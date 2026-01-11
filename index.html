@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Pong</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Simple Pong</h1>
+
+    <div class="scoreboard">
+      <div id="leftScore" class="score">0</div>
+      <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="resetBtn">Reset</button>
+        <div class="hints">
+          Controls: Move mouse over canvas or use ↑ ↓
+        </div>
+      </div>
+      <div id="rightScore" class="score">0</div>
+    </div>
+
+    <canvas id="game" width="800" height="500"></canvas>
+
+    <p class="credits">Left paddle = you (mouse or arrow keys). Right paddle = computer.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
